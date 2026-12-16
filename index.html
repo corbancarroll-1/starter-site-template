@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Fallback CSP for hosts that can't send headers. Real headers live in _headers / vercel.json. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Northwind Studio — Starter template</title>
+  <meta name="description" content="A modern, accessible starter website template with scroll motion and animated stats.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0f100d">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Not deferred on purpose: it tags <html> with .js before first paint (no flash), then waits for DOMContentLoaded. -->
+  <script src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Northwind Studio, home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Northwind<span class="brand-dot">.</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="visually-hidden">Menu</span>
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary" data-nav>
+        <ul>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a class="btn btn-small" href="#contact">Start a project</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="pulse" aria-hidden="true"></span> Booking projects for Q1 2027</p>
+          <h1 id="hero-title" class="display">
+            <span class="line reveal">We build</span>
+            <span class="line reveal"><em class="serif">brands</em> people</span>
+            <span class="line reveal">remember.</span>
+          </h1>
+          <p class="lede reveal">Strategy, identity and websites for teams who'd rather be noticed than blend in. Replace this copy with your client's own promise.</p>
+          <div class="hero-actions reveal">
+            <a class="btn" href="#contact">Start a project <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#work">See our work</a>
+          </div>
+        </div>
+        <figure class="hero-media reveal">
+          <!-- IMAGE SLOT: swap for an AI-generated hero image (see README > Imagery). Keep the alt text meaningful. -->
+          <img src="assets/img/hero.svg" width="640" height="760" alt="Abstract layered shapes in lime and coral on a dark background" fetchpriority="high">
+          <figcaption class="media-tag">Placeholder art · swap in AI image</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee" aria-label="Clients we've worked with">
+      <div class="marquee-track" data-marquee>
+        <ul class="marquee-list">
+          <li>Halcyon</li><li>Orbit Labs</li><li>Fieldnote</li><li>Parallel</li><li>Kiln &amp; Co</li><li>Brightwater</li><li>Monolith</li>
+        </ul>
+        <ul class="marquee-list" aria-hidden="true">
+          <li>Halcyon</li><li>Orbit Labs</li><li>Fieldnote</li><li>Parallel</li><li>Kiln &amp; Co</li><li>Brightwater</li><li>Monolith</li>
+        </ul>
+      </div>
+      <button class="marquee-pause" type="button" aria-pressed="false" data-marquee-toggle>Pause scrolling logos</button>
+    </section>
+
+    <!-- STATS / COUNT-UPS -->
+    <section class="stats" aria-labelledby="stats-title">
+      <div class="wrap">
+        <h2 id="stats-title" class="section-label reveal">By the numbers</h2>
+        <dl class="stats-grid">
+          <div class="stat reveal">
+            <dt>Launches shipped</dt>
+            <dd><span class="count" data-count="240" data-suffix="+">240+</span></dd>
+          </div>
+          <div class="stat reveal">
+            <dt>Avg. conversion lift</dt>
+            <dd><span class="count" data-count="38" data-suffix="%">38%</span></dd>
+          </div>
+          <div class="stat reveal">
+            <dt>Client retention</dt>
+            <dd><span class="count" data-count="96" data-suffix="%">96%</span></dd>
+          </div>
+          <div class="stat reveal">
+            <dt>Revenue influenced</dt>
+            <dd><span class="count" data-count="12.4" data-decimals="1" data-prefix="$" data-suffix="M">$12.4M</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- SERVICES BENTO -->
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-label reveal">Services</p>
+          <h2 id="services-title" class="h2 reveal">Everything a brand needs to <em class="serif">launch loud</em>.</h2>
+        </div>
+        <ul class="bento" role="list">
+          <li class="card card-xl reveal">
+            <span class="card-num" aria-hidden="true">01</span>
+            <h3>Brand identity</h3>
+            <p>Naming, logo systems, type and color that hold up from favicon to billboard.</p>
+            <img class="card-art" src="assets/img/blob.svg" alt="" width="320" height="320" loading="lazy">
+          </li>
+          <li class="card reveal">
+            <span class="card-num" aria-hidden="true">02</span>
+            <h3>Websites</h3>
+            <p>Fast, accessible builds with motion that serves the story.</p>
+          </li>
+          <li class="card card-accent reveal">
+            <span class="card-num" aria-hidden="true">03</span>
+            <h3>Content &amp; AI visuals</h3>
+            <p>Art direction paired with generated imagery, reviewed by humans.</p>
+          </li>
+          <li class="card card-wide reveal">
+            <span class="card-num" aria-hidden="true">04</span>
+            <h3>Growth experiments</h3>
+            <p>Landing pages, A/B tests and analytics set up so you know what's working.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-label reveal">Selected work</p>
+          <h2 id="work-title" class="h2 reveal">Recent <em class="serif">launches</em></h2>
+        </div>
+        <div class="work-grid">
+          <article class="work-item reveal">
+            <a href="#" class="work-link">
+              <div class="work-thumb t1"><!-- IMAGE SLOT --></div>
+              <h3>Orbit Labs <span aria-hidden="true">↗</span></h3>
+              <p>Rebrand and product site · 2026</p>
+            </a>
+          </article>
+          <article class="work-item reveal">
+            <a href="#" class="work-link">
+              <div class="work-thumb t2"><!-- IMAGE SLOT --></div>
+              <h3>Fieldnote <span aria-hidden="true">↗</span></h3>
+              <p>Identity and launch campaign · 2026</p>
+            </a>
+          </article>
+          <article class="work-item reveal">
+            <a href="#" class="work-link">
+              <div class="work-thumb t3"><!-- IMAGE SLOT --></div>
+              <h3>Kiln &amp; Co <span aria-hidden="true">↗</span></h3>
+              <p>E-commerce redesign · 2025</p>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process" id="process" aria-labelledby="process-title">
+      <div class="wrap process-grid">
+        <div class="process-intro">
+          <p class="section-label reveal">Process</p>
+          <h2 id="process-title" class="h2 reveal">Four steps.<br><em class="serif">No surprises.</em></h2>
+          <div class="progress-rail" aria-hidden="true"><span data-progress></span></div>
+        </div>
+        <ol class="steps">
+          <li class="step reveal"><span class="step-n" aria-hidden="true">01</span><div><h3>Discover</h3><p>Workshops, audits and interviews to find what makes you different.</p></div></li>
+          <li class="step reveal"><span class="step-n" aria-hidden="true">02</span><div><h3>Define</h3><p>Positioning and a visual direction you sign off before we build.</p></div></li>
+          <li class="step reveal"><span class="step-n" aria-hidden="true">03</span><div><h3>Design &amp; build</h3><p>Weekly demos on a live staging link. Feedback lands in days, not months.</p></div></li>
+          <li class="step reveal"><span class="step-n" aria-hidden="true">04</span><div><h3>Launch &amp; grow</h3><p>We ship, measure and keep improving after day one.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="quote" aria-label="Client testimonial">
+      <div class="wrap">
+        <figure class="reveal">
+          <blockquote>
+            <p>“They gave us a brand that finally matches the product. Sign-ups doubled in the first month.”</p>
+          </blockquote>
+          <figcaption>Jordan Reyes, <span>Head of Growth, Orbit Labs</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="section-label reveal">Contact</p>
+          <h2 id="contact-title" class="h2 reveal">Got a project?<br><em class="serif">Let's talk.</em></h2>
+          <p class="reveal muted">We reply within one business day.</p>
+        </div>
+        <form class="form reveal" action="#" method="post" novalidate data-form>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required maxlength="80" aria-describedby="name-err">
+            <p class="error" id="name-err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required maxlength="120" aria-describedby="email-err">
+            <p class="error" id="email-err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="message">Project details</label>
+            <textarea id="message" name="message" rows="4" required minlength="10" maxlength="2000" aria-describedby="message-err"></textarea>
+            <p class="error" id="message-err" aria-live="polite"></p>
+          </div>
+          <!-- Honeypot: hidden from people and assistive tech, catches simple bots -->
+          <div class="hp" aria-hidden="true">
+            <label for="website">Leave this empty</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <button class="btn" type="submit">Send message <span aria-hidden="true">→</span></button>
+          <p class="form-status" role="status" data-form-status></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-big" aria-hidden="true">Northwind<span class="brand-dot">.</span></p>
+      <div class="footer-row">
+        <p>© <span data-year>2026</span> Northwind Studio. Template by your team.</p>
+        <ul class="footer-links">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#top">Back to top ↑</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
