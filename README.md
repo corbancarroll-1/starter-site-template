@@ -22,3 +22,6 @@ Spots marked `<!-- IMAGE SLOT -->` use placeholder SVG or CSS art. Replace them 
 - Wire the form to a real endpoint and **validate on the server too**. Add that endpoint's host to `connect-src`/`form-action`.
 - The `<meta>` CSP is a fallback; the header version is the real one.
 - `Strict-Transport-Security` includes `preload`: only keep that once the domain is HTTPS-only for good.
+
+## Tap-to-call page (`call/`)
+`/call/#5125550123` opens the phone's dialer for that US number, with a big Call button as a fallback. It exists because pages that run inside a sandboxed frame can't open `tel:` links themselves but can link here. It holds no names or numbers. Delete the folder when copying this template for a client.
